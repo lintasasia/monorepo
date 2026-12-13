@@ -52,7 +52,7 @@
         "@vitest/coverage-v8": "^4.1.11",
         "@vitest/ui": "^4.1.11",
         "dotenv": "^17.4.2",
-        "happy-dom": "^20.11.6",
+        "happy-dom": "^21.0.4",
         "npm-check-updates": "catalog:",
         "oxfmt": "catalog:",
         "oxlint": "catalog:",
@@ -60,7 +60,7 @@
         "tailwindcss": "^4.3.3",
         "tailwindcss-motion": "^1.1.1",
         "typescript": "catalog:",
-        "vite": "~8.2.2",
+        "vite": "~6.4.5",
         "vite-plugin-devtools-json": "^1.1.0",
         "vitest": "^4.1.11"
     }
